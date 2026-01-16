@@ -1,0 +1,32 @@
+server:
+  port: 9351
+  tomcat:
+    uri-encoding: UTF-8
+
+spring:
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/homework?&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf8
+    username: root
+    password: rhy040401
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+# AI配置
+ai:
+  api-key: sk-EN8ODtSp9i05djDjOTtbpCtWzKRkXZq0feIoWjasF2whYujq
+  api-url: https://yinli.one/v1
+  model: claude-3-5-haiku-20241022
+

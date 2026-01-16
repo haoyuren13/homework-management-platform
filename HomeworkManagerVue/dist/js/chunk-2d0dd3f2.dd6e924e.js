@@ -1,0 +1,2 @@
+(window["webpackJsonp"]=window["webpackJsonp"]||[]).push([["chunk-2d0dd3f2"],{8125:function(e,t,n){"use strict";n.r(t);var r=function(){var e=this,t=e.$createElement;e._self._c;return e._m(0)},s=[function(){var e=this,t=e.$createElement,n=e._self._c||t;return n("div",[n("img",{attrs:{src:"https://gitee.com/xqnode/images/raw/master/imgs/微信.png",width:"300"}})])}],a={name:"Donate"},c=a,i=n("2877"),o=Object(i["a"])(c,r,s,!1,null,"4d4f1528",null);t["default"]=o.exports}}]);
+//# sourceMappingURL=chunk-2d0dd3f2.dd6e924e.js.map
